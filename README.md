@@ -162,4 +162,20 @@ To run any specific problem locally:
 |  |
 | ------- |
 | [0078-subsets](https://github.com/karshhkr/DSA-DailyQuestion/tree/master/0078-subsets) |
+## Depth-First Search
+|  |
+| ------- |
+| [1971-find-if-path-exists-in-graph](https://github.com/karshhkr/DSA-DailyQuestion/tree/master/1971-find-if-path-exists-in-graph) |
+## Breadth-First Search
+|  |
+| ------- |
+| [1971-find-if-path-exists-in-graph](https://github.com/karshhkr/DSA-DailyQuestion/tree/master/1971-find-if-path-exists-in-graph) |
+## Union-Find
+|  |
+| ------- |
+| [1971-find-if-path-exists-in-graph](https://github.com/karshhkr/DSA-DailyQuestion/tree/master/1971-find-if-path-exists-in-graph) |
+## Graph Theory
+|  |
+| ------- |
+| [1971-find-if-path-exists-in-graph](https://github.com/karshhkr/DSA-DailyQuestion/tree/master/1971-find-if-path-exists-in-graph) |
 <!---LeetCode Topics End-->
