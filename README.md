@@ -46,6 +46,7 @@ To run any specific problem locally:
 | [0078-subsets](https://github.com/karshhkr/DSA-DailyQuestion/tree/master/0078-subsets) |
 | [0136-single-number](https://github.com/karshhkr/DSA-DailyQuestion/tree/master/0136-single-number) |
 | [0162-find-peak-element](https://github.com/karshhkr/DSA-DailyQuestion/tree/master/0162-find-peak-element) |
+| [0212-word-search-ii](https://github.com/karshhkr/DSA-DailyQuestion/tree/master/0212-word-search-ii) |
 | [0268-missing-number](https://github.com/karshhkr/DSA-DailyQuestion/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/karshhkr/DSA-DailyQuestion/tree/master/0287-find-the-duplicate-number) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/karshhkr/DSA-DailyQuestion/tree/master/0442-find-all-duplicates-in-an-array) |
@@ -75,6 +76,7 @@ To run any specific problem locally:
 |  |
 | ------- |
 | [0074-search-a-2d-matrix](https://github.com/karshhkr/DSA-DailyQuestion/tree/master/0074-search-a-2d-matrix) |
+| [0212-word-search-ii](https://github.com/karshhkr/DSA-DailyQuestion/tree/master/0212-word-search-ii) |
 | [0733-flood-fill](https://github.com/karshhkr/DSA-DailyQuestion/tree/master/0733-flood-fill) |
 | [1672-richest-customer-wealth](https://github.com/karshhkr/DSA-DailyQuestion/tree/master/1672-richest-customer-wealth) |
 ## Binary Search
@@ -142,6 +144,7 @@ To run any specific problem locally:
 | ------- |
 | [0013-roman-to-integer](https://github.com/karshhkr/DSA-DailyQuestion/tree/master/0013-roman-to-integer) |
 | [0058-length-of-last-word](https://github.com/karshhkr/DSA-DailyQuestion/tree/master/0058-length-of-last-word) |
+| [0212-word-search-ii](https://github.com/karshhkr/DSA-DailyQuestion/tree/master/0212-word-search-ii) |
 | [0344-reverse-string](https://github.com/karshhkr/DSA-DailyQuestion/tree/master/0344-reverse-string) |
 | [0392-is-subsequence](https://github.com/karshhkr/DSA-DailyQuestion/tree/master/0392-is-subsequence) |
 | [3340-check-balanced-string](https://github.com/karshhkr/DSA-DailyQuestion/tree/master/3340-check-balanced-string) |
@@ -164,6 +167,7 @@ To run any specific problem locally:
 |  |
 | ------- |
 | [0078-subsets](https://github.com/karshhkr/DSA-DailyQuestion/tree/master/0078-subsets) |
+| [0212-word-search-ii](https://github.com/karshhkr/DSA-DailyQuestion/tree/master/0212-word-search-ii) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -182,4 +186,8 @@ To run any specific problem locally:
 |  |
 | ------- |
 | [1971-find-if-path-exists-in-graph](https://github.com/karshhkr/DSA-DailyQuestion/tree/master/1971-find-if-path-exists-in-graph) |
+## Trie
+|  |
+| ------- |
+| [0212-word-search-ii](https://github.com/karshhkr/DSA-DailyQuestion/tree/master/0212-word-search-ii) |
 <!---LeetCode Topics End-->
